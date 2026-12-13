@@ -1,0 +1,48 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env/
+rf_env/
+
+# Environment variables (secrets) — never commit; only the .env.example templates are tracked
+.env
+.env.*
+*.env
+!.env.example
+.codespaces/
+
+# Videos / large media
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+
+# YOLO / training artifacts
+runs/
+**/volley.v4i.yolov8/
+
+# Per-video generated artifacts (uploads, thumbnails, calibration/analysis JSON) —
+# these are runtime output for a specific user's video, not source or dataset.
+volleyai/backend/uploads/
+
+# Scoreboard-model working data (raw video + extracted frame exports)
+volleyai/backend/export/
+
+# Legacy stray output files (pre-runs/ convention)
+volleyai/backend/detection_models/all_three/volley_analytics.json
+volleyai/backend/detection_models/all_three/player_stats.json
+volleyai/backend/detection_models/ball_and_player/volley_analytics.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Retired/backup model checkpoints, kept on disk for reference but not tracked
+volleyai/backend/detection_models/old_models/
